@@ -1,0 +1,27 @@
+{
+  "name": "Eulalie Dodo",
+  "short_name": "Eulalie Dodo",
+  "description": "Calculateur minimaliste d'heures de coucher et de réveil selon les cycles de sommeil.",
+  "lang": "fr",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0e14",
+  "theme_color": "#0b0e14",
+  "categories": ["health", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230b0e14'/%3E%3Ccircle cx='256' cy='256' r='156' fill='none' stroke='%231e2536' stroke-width='22'/%3E%3Ccircle cx='256' cy='256' r='156' fill='none' stroke='%23eab676' stroke-width='22' stroke-linecap='round' stroke-dasharray='700 980' transform='rotate(-90 256 256)'/%3E%3Cdefs%3E%3Cmask id='m'%3E%3Crect width='512' height='512' fill='%23fff'/%3E%3Ccircle cx='286' cy='224' r='68' fill='%23000'/%3E%3C/mask%3E%3C/defs%3E%3Ccircle cx='248' cy='260' r='80' fill='%23eef1f6' mask='url(%23m)'/%3E%3Ccircle cx='304' cy='212' r='10' fill='%23eab676'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%230b0e14'/%3E%3Ccircle cx='256' cy='256' r='156' fill='none' stroke='%231e2536' stroke-width='22'/%3E%3Ccircle cx='256' cy='256' r='156' fill='none' stroke='%23eab676' stroke-width='22' stroke-linecap='round' stroke-dasharray='700 980' transform='rotate(-90 256 256)'/%3E%3Cdefs%3E%3Cmask id='m'%3E%3Crect width='512' height='512' fill='%23fff'/%3E%3Ccircle cx='286' cy='224' r='68' fill='%23000'/%3E%3C/mask%3E%3C/defs%3E%3Ccircle cx='248' cy='260' r='80' fill='%23eef1f6' mask='url(%23m)'/%3E%3Ccircle cx='304' cy='212' r='10' fill='%23eab676'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
